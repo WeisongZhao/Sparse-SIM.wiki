@@ -1,4 +1,1 @@
-<p align='center'>
-  <img src='https://github.com/WeisongZhao/Sparse-SIM/blob/master/sources/HIT.jpg' width='120'/>
-  <img src='https://github.com/WeisongZhao/Sparse-SIM/blob/master/sources/PKU.jpg' width='120'/>
-</p>
+If any bugs is found, please just open an issue on this Github repository!
