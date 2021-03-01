@@ -25,7 +25,7 @@ We introduced a four-step workflow to finetune these content-aware parameters, w
 ## Content-aware parameters:
 - **Image fidelity**: This parameter denotes the distance between the image before and after the sparse reconstruction and is the inverse of the xy continuity. Usually, we use a large value (1000~300) for high SNR images. 
 - **Sparsity**: This parameter represents the relative sparsity constraint enforced on the reconstruction. Usually, we pre-set this value to one-tenth of the image fidelity term. However, an unnecessary high sparsity value may remove weak signals. Thus we need to finetune this parameter back-and-forth based on the final deconvolution result.
-- **Iterative deconvolution times**: This parameter sets the times for the post iteration deconvolution. Because the LW method is slower than the vector extrapolation version of the RL method in reaching convergence, we choose 5~15 iteration times for the RL algorithm and 30~50 for the LW algorithm.
+- **Iterative deconvolution times**: This parameter sets the times for the post iteration deconvolution. Because the LW method is slower than the vector extrapolation version of the RL method in reaching convergence, we choose 5-15 iteration times for the RL algorithm and 30-50 for the LW algorithm.
 
 ## TAKE HOME messages: 
 - The ten parameters in the first two categories are primarily determined by the optical system and image property and need little tuning. 
