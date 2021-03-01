@@ -1,22 +1,5 @@
-# Main parameters
-We included thirteen parameters to adapt to different hardware environments, experimental conditions, and fluorescence microscopes. To simplify the usage of this software, we have classified them into three categories: fixed parameters, image 419
-property parameters, and content-aware parameters.
-
-[![gui](./sources/GUIv2.png)](#)
+This software package is a tool for fluorescent (or intensity-based) image restoration including xy (2D), xy-t (2D along t axis), and xy-z (3D) images. It is based on the natural priori knowledge of biological fluorescent images: sparsity and continuity along xy-t (z) axes. It is a part of publication, you can find more details from the corresponding paper: Weisong Zhao et al. Extending resolution of structured illumination microscopy with sparse deconvolution, Nature Biotechnology, X, XXX-XXX (2021). 
 
 <p align="center">
 <img src='./sources/GUIv2.png' width=750>
 </p>
-
-
-## Fixed parameters
-
-
-
-
-### Options:
-- 3D imaging: The input images are whether or not 3D images.
-- GAIN: the brightness of the image can be altered via this control bar.
-- Background: The background estimation level chosen by user. 
-- Iterative deconvolution : The deconvolution method chosen by user.
-- Up-sampling: The up-sampling method chosen by user. 
