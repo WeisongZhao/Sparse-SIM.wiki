@@ -1,15 +1,16 @@
 # Main parameters
+We included thirteen parameters to adapt to different hardware environments, experimental conditions, and fluorescence microscopes. To simplify the usage of this software, we have classified them into three categories: fixed parameters, image 419
+property parameters, and content-aware parameters.
 
-| **Parameter**              | **Description**  | **Situations** | **Recommended** |
-| :--------:                   | :-----:           |:----:          | :----:          |
-| **Pixel size (nm)**  | For iterative deconvolution|   ----         |Fit your system|
-| **Wave length (nm)**  | For iterative deconvolution|   ----         |Fit your system|
-| **Numerical aperture**  | For iterative deconvolution|   ----         |Fit your system, and algorithm parameters|
-| **Sparse iteration times**  | Sparsity recon. iteration times|Over-sampling (Spatial on/ off)|300/100|
-| **Image fidelity**  | Data fidelity |Over-sampling (Spatial on/off)|low/high|
-| **t(z)axial continuity**  |Data continuity in t or z |-----|0~1|
-| **Sparsity**  |Data sparsity|Artifacts little/much|low/high|
-| **Iterative deblur times**  |  The iteration times of deblur|-----|5-15(LR)/30-50(LW)|
+<p align="center">
+<img src='./sources/GUIv2.png' width=750>
+</p>
+
+
+## Fixed parameters
+
+
+
 
 ### Options:
 - 3D imaging: The input images are whether or not 3D images.
