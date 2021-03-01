@@ -3,4 +3,6 @@ This software package is It is an universal post-processing framework for fluore
 
 ![](https://github.com/WeisongZhao/Sparse-SIM/blob/master/sources/GUIv2.png)
 
-The content in the following wiki can also be found in the [publication](https://www.nature.com/nbt) and the [user-manual](https://github.com/WeisongZhao/Sparse-SIM/blob/master/UserManual.pdf). You can also find some fancy results on my [website](https://weisongzhao.github.io/MyWeb2/portfolio-4-col.html)
+The content in the following wiki can also be found in the [publication](https://www.nature.com/nbt) and the [user-manual](https://github.com/WeisongZhao/Sparse-SIM/blob/master/UserManual.pdf). 
+
+You can also find some fancy results and comparisons on my [website](https://weisongzhao.github.io/MyWeb2/portfolio-4-col.html)
