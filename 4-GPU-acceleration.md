@@ -4,11 +4,11 @@ To achieve more effective GPU acceleration, the `CUDA C` code (`.cu`) for GPU ac
 
 ### Tested platform
 This software has been tested on: 
-- Matlab R2017b on (Win 10: 128 GB and NVIDIA Titan Xp: 12GB; CUDA 9.1); 
-- Matlab R2019b on (Win 10: 128 GB and NVIDIA Titan RTX: 24GB; CUDA 10.0);
-- Matlab R2019b on (Win10: 16GB and NVIDIA GTX1050Ti: 4GB, CUDA 10.2)
-- Matlab R2015b on (CentOS7: 64GB and Tesla K40 :12GB, CUDA 9.0)
-- Matlab R2018b on (Ubuntu18.04, 16GB and NVIDIA TITAN Xp: 12GB, CUDA 10.1)
-- Matlab R2017b on (MacOS 10, 8GB without GPU acceleration)
+- MATLAB R2017b on (Win 10: 128 GB and NVIDIA Titan Xp: 12GB; CUDA 9.1); 
+- MATLAB R2019b on (Win 10: 128 GB and NVIDIA Titan RTX: 24GB; CUDA 10.0);
+- MATLAB R2019b on (Win 10: 16GB and NVIDIA GTX1050Ti: 4GB, CUDA 10.2);
+- MATLAB R2015b on (CentOS 7: 64GB and Tesla K40 :12GB, CUDA 9.0);
+- MATLAB R2018b on (Ubuntu 18.04: 16GB and NVIDIA TITAN Xp: 12GB, CUDA 10.1);
+- MATLAB R2017b on (MacOS 10: 8GB without GPU acceleration).
 
 One or more GPUs with large memory is recommended for fast execution (see Matlab documentation for supported GPU models).
