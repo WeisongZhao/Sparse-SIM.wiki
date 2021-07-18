@@ -4,7 +4,7 @@ The Sparse deconvolution is an universal post-processing framework for fluoresce
 
 <b>It is a part of publication. For algorithmic details, please refer to:<b>
 
-[Weisong Zhao et al. Extending resolution of structured illumination microscopy with sparse deconvolution, Nature Biotechnology, X, XXX-XXX (2021)](https://www.nature.com/nbt/). 
+[Weisong Zhao et al. Improving live-cell super-resolution fluorescence microscopy with sparse deconvolution, Nature Biotechnology, X, XXX-XXX (2021)](https://www.nature.com/nbt/). 
 
 ![](https://github.com/WeisongZhao/Sparse-SIM/blob/master/sources/GUIv2.png)
 
